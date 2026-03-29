@@ -1,0 +1,35 @@
+#Enable/Disable Server Entries overrides
+enabled = true
+#Internal Version Number. NO TOUCHY!
+version = 3
+#Server override entries
+
+[[entry]]
+	ip = "188.64.33.65:25565"
+
+	[[entry.presence]]
+		#The Activity type to use for this RPC. Valid types are: PLAYING, STREAMING, LISTENING, WATCHING, CUSTOM, COMPETING
+		type = "PLAYING"
+		#The first line of text under the app name
+		description = "Playing on the WayFinder SMP with {{server.players.count}} players"
+		#The second line of text under the app name
+		state = "Playing online"
+		#The Asset ID or URLs of images to randomly use for the large image
+		largeImageKey = ["https://cdn.modrinth.com/data/M3zv3XQf/d955d25ca118370ad8315e38a5db9d72c271db86.png"]
+		#The text to show when someone hovers over the largeImage
+		largeImageText = "Minecraft {{game.version}} (Modded)"
+		#The Asset ID or URLs of images to randomly use for the small image
+		smallImageKey = ["{{images.player}}"]
+		#The text to show when someone hovers over the smallImage
+		smallImageText = "{{player.name}}"
+		#The Twitch or Youtube URL to use when type is set to STREAMING
+		streamingActivityUrl = "https://twitch.tv/twitch"
+		#List of buttons (max 2) to show on the RPC
+
+		[[entry.presence.buttons]]
+			label = "Join"
+			url = "https://modrinth.com/server/wayfinder-smp"
+
+		[[entry.presence.buttons]]
+			label = "Discord"
+			url = "https://discord.gg/qmrmQTrnVY"
