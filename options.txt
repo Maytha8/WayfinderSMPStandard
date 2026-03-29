@@ -42,7 +42,7 @@ ao:true
 prioritizeChunkUpdates:0
 biomeBlendRadius:2
 renderClouds:"false"
-resourcePacks:["builtin/crittersandcompanions","vanilla","mod_resources","Moonlight Mods Dynamic Assets","fabric","netherexp:jne_emissive","netherexp:jne_retextures","black_icons"]
+resourcePacks:["builtin/crittersandcompanions","vanilla","continuity:default","continuity:glass_pane_culling_fix","mod_resources","Moonlight Mods Dynamic Assets","fabric","netherexp:jne_emissive","netherexp:jne_retextures","black_icons"]
 incompatibleResourcePacks:[]
 lastServer:188.64.33.65:25566
 lang:en_us
