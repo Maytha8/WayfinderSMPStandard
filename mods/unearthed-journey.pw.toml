@@ -1,0 +1,13 @@
+name = "Unearthed Journey"
+filename = "unearthed_journey-2.2.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/SX3EgkYd/versions/O9xJ0NwG/unearthed_journey-2.2.3.jar"
+hash-format = "sha512"
+hash = "a9ec0eedb8d2a01787a9a31342af0b2e274c9bef27c1d3cdaba8ff5577f483d162c4bd9fee86ea34b16409c070009116a7408904c8ab0b0ae3b2e27b7599a1ca"
+
+[update]
+[update.modrinth]
+mod-id = "SX3EgkYd"
+version = "O9xJ0NwG"

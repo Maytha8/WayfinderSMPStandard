@@ -1,0 +1,13 @@
+name = "Sky Lands"
+filename = "SkyLands-0.6.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WP5prCOu/versions/VmLmxoTX/SkyLands-0.6.1.jar"
+hash-format = "sha512"
+hash = "7f705819bd9142254e71fcc3b9e1c0a6ed4910a12d6aef05ee128a19f1f34f230547f258dd029ad9a1c18c711afe049dcb0e75ee54555a1f2bb6b64cd9eb976d"
+
+[update]
+[update.modrinth]
+mod-id = "WP5prCOu"
+version = "VmLmxoTX"

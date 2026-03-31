@@ -1,0 +1,13 @@
+name = "fapdos' Nether Mobs: Recrafted"
+filename = "fnm_recrafted_1130.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OIomL6zo/versions/1TMeK8oJ/fnm_recrafted_1130.jar"
+hash-format = "sha512"
+hash = "4f683128b23b8ab5de432318678729655e1210fbf13051c8dbeba049a1a028bca11142df0a457954a82e265afa414788d70776f5b07edb96df4318aeb053d69c"
+
+[update]
+[update.modrinth]
+mod-id = "OIomL6zo"
+version = "1TMeK8oJ"

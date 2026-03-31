@@ -1,0 +1,13 @@
+name = "Wayfinder SMP Modpack"
+version = "1.2.0"
+description = "The official modpack for the WayFinder SMP"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "80b99316a1379cab8d7760cfe6709559e16bd82bf0d77f2559479fb93862fe1a"
+
+[versions]
+forge = "47.4.10"
+minecraft = "1.20.1"

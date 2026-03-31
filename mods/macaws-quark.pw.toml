@@ -1,0 +1,13 @@
+name = "Macaw's Quark"
+filename = "mcwquark-1.20.1-1.6.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uLtxXFVm/versions/m40Y5N1T/mcwquark-1.20.1-1.6.1.jar"
+hash-format = "sha512"
+hash = "06fd01d38f81411a73bfe668c4426063110b054b8db552b0c05d767a47c952f0a8a54d13e90ffdf9a134dc650f09c75c481fd439d254c73d2042c48f2eb47acd"
+
+[update]
+[update.modrinth]
+mod-id = "uLtxXFVm"
+version = "m40Y5N1T"

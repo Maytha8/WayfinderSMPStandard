@@ -1,0 +1,13 @@
+name = "Essential Mod"
+filename = "Essential_1-3-10-6_forge_1-20-1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/k2ZPuTBm/versions/hpsjmql3/Essential_1-3-10-6_forge_1-20-1.jar"
+hash-format = "sha512"
+hash = "3b10b64b13a944045ab815e2228384dfa066ccc3b94879bb5f9fe0a576fa7715cfae982871164e7cda59b66a7d3df38ea00ca8967dfb888b2a6a3586e56bf90a"
+
+[update]
+[update.modrinth]
+mod-id = "k2ZPuTBm"
+version = "hpsjmql3"

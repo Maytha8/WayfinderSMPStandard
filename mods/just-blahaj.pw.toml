@@ -1,0 +1,13 @@
+name = "Just Blahaj"
+filename = "just_blahaj-3.1.0-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NcD25WXU/versions/OxgrnBlQ/just_blahaj-3.1.0-forge-1.20.1.jar"
+hash-format = "sha512"
+hash = "cea9c963df43c20db3af1b984f47352d05292340a2583ce7aecc30649d9108427df0c6cdbc9ca71b229a69b3ad311f8f19e1d72dba9e638c46764bde20634a84"
+
+[update]
+[update.modrinth]
+mod-id = "NcD25WXU"
+version = "OxgrnBlQ"

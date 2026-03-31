@@ -1,0 +1,13 @@
+name = "Sweeper Maid"
+filename = "sweeper_maid-1.1.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/XBjSDj8t/versions/ZptEa3Xa/sweeper_maid-1.1.1.jar"
+hash-format = "sha512"
+hash = "372671e7a4c1d05b08d31d4f478cc11704eca955b39afbbe55466a255ef1c04123e9740e7b713a1742f3c01f10f04ac24588a3a00e07733efe7bbe4762f567cf"
+
+[update]
+[update.modrinth]
+mod-id = "XBjSDj8t"
+version = "ZptEa3Xa"

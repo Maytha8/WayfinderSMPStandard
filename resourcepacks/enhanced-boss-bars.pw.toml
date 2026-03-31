@@ -1,0 +1,13 @@
+name = "Enhanced Boss Bars"
+filename = "[1.5] Enhanced Boss Bars.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/U5SedJ9S/versions/iDFU9huR/%5B1.5%5D%20Enhanced%20Boss%20Bars.zip"
+hash-format = "sha512"
+hash = "8e17d545d605950229107f44e590d438c824b34afafa9798ee87793528ca8412c19d1617aa2f75af6e599f488bb581420f5f9b1248cf84947114cf219683823c"
+
+[update]
+[update.modrinth]
+mod-id = "U5SedJ9S"
+version = "iDFU9huR"
